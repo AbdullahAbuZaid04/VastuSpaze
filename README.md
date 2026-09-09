@@ -22,7 +22,7 @@
 1. تحميل المشروع:
 
 ```bash
-git clone https://github.com/AbdullahAbuZaid04/VastuSpaze.git
+git clone https://github.com/abdullahmabuzaid/VastuSpaze.git
 ```
 
 2. تثبيت المكتبات:
